@@ -6,3 +6,7 @@ The Android client of Autharie. It talks to the control plane API
 ```sh
 ./gradlew assembleDebug
 ```
+
+## License
+
+AGPL-3.0-only. See [LICENSE](LICENSE).
